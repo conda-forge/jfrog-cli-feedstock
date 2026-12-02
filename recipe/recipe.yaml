@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.133.0"
+  version: "2.135.0"
 
 package:
   name: jfrog-cli
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/jfrog/jfrog-cli/archive/v${{ version }}.tar.gz
-  sha256: 09e6021bb64b95eb9d8d5b30560b295ddd1e2da52b5d82c39e804d7b1ff3d963
+  sha256: 6570830de00de88c7bff31dcbd64ab44b077a86d1b9fd9e7077b7ed38077fbe8
 
 build:
   number: 0
